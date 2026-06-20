@@ -1,0 +1,13 @@
+ Attack Surface Analysis: external infrastructure vs. Windows Lab
+Same script, two different stories:
+Target 1: (external infrastructure)
+4 open ports (21, 80, 443, 587)
+/partners/ directory exposed
+4+ minute scan time
+Target 2: (my Windows lab VM)
+1000 ports filtered
+Zero services exposed
+23-second scan (host discovery only)
+Command used: nmap --script http-enum [target]
+Key takeaway: Proper host firewall configuration reduces attack surface to nearly zero. The Windows host didn't even respond to HTTP enumeration attempts the script had nothing to work with.
+This is why defense-in-depth matters: What you can't see, you can't easily exploit.
