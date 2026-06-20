@@ -1,0 +1,16 @@
+Technical Focus:
+🔴 NSE Scripting in Action: Web Enumeration Lab
+Recently conducted authorized reconnaissance using Nmap Scripting Engine (NSE) in my home lab environment. Target: Infrastructure 
+Tool: nmap --script http-enum
+Key Finding: Discovered potentially interesting directory /partners/ through automated HTTP enumeration
+Technical Details:
+Scanned 1000 ports, 996 filtered
+Services detected: FTP (21), HTTP (80), HTTPS (443), SMTP submission (587)
+Script execution time: 4 minutes
+Latency: 55ms
+Why this matters: The http-enum script systematically probes for common web directories and files that might expose sensitive functionality or information. The /partners/ directory could indicate:
+Partner portal access points
+API endpoints
+Legacy application interfaces
+This demonstrates how automated enumeration can efficiently identify attack surface areas during authorized penetration testing.
+Environment: Kali Linux | Nmap 7.98 | Legal lab setup only
